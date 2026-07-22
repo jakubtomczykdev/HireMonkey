@@ -1,0 +1,20 @@
+{
+    "target_url": "https://api.github.com",
+    "listen_port": ":8080",
+    "cors_enabled": true,
+    "global_chaos": {
+        "latency_chance": 10,
+        "latency_ms": 500,
+        "error_chance": 5,
+        "timeout_chance": 2
+    },
+    "routes": [
+        {
+            "path": "/api/critical",
+            "latency_chance": 50,
+            "latency_ms": 3000,
+            "error_chance": 20,
+            "timeout_chance": 10
+        }
+    ]
+}
